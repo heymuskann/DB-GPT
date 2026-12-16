@@ -32,6 +32,7 @@ Integration Packages
 | Milvus      | ✅         | --extra storage_milvus         |       
 | Elasticsearch | ✅         | --extra storage_elasticsearch   |        
 | OceanBase   | ✅         | --extra storage_obvector      |
+| supermemory | ✅         | --extra storage_supermemory   |
 
 
 # Graph RAG Storage Providers

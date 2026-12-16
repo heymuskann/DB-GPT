@@ -208,6 +208,7 @@ When creating a knowledge base, you choose which index store(s) to use — one o
 | **Milvus** | Distributed vector database for production scale | `storage_milvus` |
 | **PGVector** | PostgreSQL extension for vector operations | `storage_pgvector` |
 | **Valkey** | High-performance in-memory vector store with HNSW/FLAT indexing | `storage_valkey` |
+| **supermemory** | Hosted or self-hosted API that chunks, embeds and searches the text itself | `storage_supermemory` |
 | **Weaviate** | Cloud-native vector search engine | `storage_weaviate` |
 | **Elasticsearch** | Full-text + vector hybrid search | `storage_elasticsearch` |
 | **OceanBase** | Cloud-native distributed database | `storage_oceanbase` |

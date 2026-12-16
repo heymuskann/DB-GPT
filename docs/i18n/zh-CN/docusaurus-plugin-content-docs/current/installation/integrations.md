@@ -27,6 +27,7 @@ DB-GPT 支持多种数据源、RAG 存储以及图谱存储集成，帮助你把
 | Milvus | ✅ | `--extra storage_milvus` |
 | Elasticsearch | ✅ | `--extra storage_elasticsearch` |
 | OceanBase | ✅ | `--extra storage_obvector` |
+| supermemory | ✅ | `--extra storage_supermemory` |
 
 ## Graph RAG 存储提供方
 

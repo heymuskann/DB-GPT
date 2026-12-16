@@ -82,6 +82,7 @@ storage_elasticsearch = ["elasticsearch"]
 storage_qdrant = ["qdrant-client>=1.17.1; python_version < '3.13'"]
 storage_obvector = ["pyobvector"]
 storage_valkey = ["valkey-glide>=2.5.2"]
+storage_supermemory = ["supermemory>=5.0.1"]
 
 file_oss = [
     "oss2" # Aliyun OSS
