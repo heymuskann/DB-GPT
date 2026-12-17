@@ -1,0 +1,72 @@
+---
+title: "Supermemory Config Configuration"
+description: "supermemory vector store config."
+---
+
+import { ConfigDetail } from "@site/src/components/mdx/ConfigDetail";
+
+<ConfigDetail config={{
+  "name": "SupermemoryVectorConfig",
+  "description": "supermemory vector store config.",
+  "documentationUrl": null,
+  "parameters": [
+    {
+      "name": "user",
+      "type": "string",
+      "required": false,
+      "description": "The user of vector store, if not set, will use the default user."
+    },
+    {
+      "name": "password",
+      "type": "string",
+      "required": false,
+      "description": "The password of vector store, if not set, will use the default password."
+    },
+    {
+      "name": "max_chunks_once_load",
+      "type": "integer",
+      "required": false,
+      "description": "The max chunks once load in vector store, if not set, will use the default value 10."
+    },
+    {
+      "name": "max_threads",
+      "type": "integer",
+      "required": false,
+      "description": "The max threads in vector store, if not set, will use the default value 1."
+    },
+    {
+      "name": "api_key",
+      "type": "string",
+      "required": false,
+      "description": "The supermemory API key. Defaults to the SUPERMEMORY_API_KEY environment variable."
+    },
+    {
+      "name": "base_url",
+      "type": "string",
+      "required": false,
+      "description": "The URL of a self-hosted supermemory server, for example http://localhost:6767. Defaults to the SUPERMEMORY_BASE_URL environment variable, then supermemory's hosted API."
+    },
+    {
+      "name": "rerank",
+      "type": "boolean",
+      "required": false,
+      "description": "Rerank search results for better ordering. Adds about 100 ms to each search, and can bill one extra operation.",
+      "defaultValue": "False"
+    },
+    {
+      "name": "rewrite_query",
+      "type": "boolean",
+      "required": false,
+      "description": "Search several rewrites of the query and merge the results. Adds latency to each search, and can bill one extra operation.",
+      "defaultValue": "False"
+    },
+    {
+      "name": "timeout",
+      "type": "number",
+      "required": false,
+      "description": "Seconds to wait for each supermemory request.",
+      "defaultValue": "20.0"
+    }
+  ]
+}} />
+
